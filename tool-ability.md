@@ -1,5 +1,5 @@
 ### Tool ability
-Evry enderite tool has a text `Teleport changes left 5/5`
+Evry enderite tool has a text  that locks like this `Teleport changes left 5/5`
 ## Teleport changes?
 # How to use
 you make an entity for example a pig tack damage by one of the items
